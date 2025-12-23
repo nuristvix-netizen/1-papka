@@ -1,0 +1,16 @@
+ git config --global user.name "Maksat Birimkulov"
+git config --global user.email maxbirimkulov@mail.ru
+
+git init 
+git status   посмотреть статус проекта 
+git add .
+git commit -m "your message"
+git remote add origin https://github.com/maxbirimkulov/sdsdss.git
+git push -u origin master    отправить на гитхаб
+
+git branch gh-pages
+gh-pages это строгое название дл€ хостинга от гитхаб
+
+вашЋогин.github.io/название–епозитори€
+
+https://github.com/maxbirimkulov/gitExample

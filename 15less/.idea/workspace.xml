@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="8d0223e6-8670-4594-a7ea-2342065d64e8" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="30J2BRFDMgX0fvciCVRLRUe6aKo" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="list.type.of.created.stylesheet" value="CSS" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8d0223e6-8670-4594-a7ea-2342065d64e8" name="Default Changelist" comment="" />
+      <created>1753331218844</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1753331218844</updated>
+      <workItem from="1753331222807" duration="5189000" />
+      <workItem from="1753351952541" duration="57000" />
+      <workItem from="1753504176463" duration="5205000" />
+      <workItem from="1753514943692" duration="5000" />
+      <workItem from="1753630945824" duration="599000" />
+      <workItem from="1753675766572" duration="142000" />
+      <workItem from="1753762476199" duration="6435000" />
+      <workItem from="1753781329485" duration="3000" />
+      <workItem from="1753935052557" duration="6474000" />
+      <workItem from="1754108100820" duration="3552000" />
+      <workItem from="1754215855436" duration="223000" />
+      <workItem from="1754367017891" duration="8375000" />
+      <workItem from="1754539825461" duration="5413000" />
+      <workItem from="1765624978633" duration="106000" />
+      <workItem from="1765626534787" duration="178000" />
+      <workItem from="1765877057510" duration="200000" />
+      <workItem from="1765879781402" duration="307000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="425" y="185" key="run.anything.popup" timestamp="1765879991714">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="425" y="185" key="run.anything.popup/0.0.1536.816@0.0.1536.816" timestamp="1765879991714" />
+  </component>
+</project>
